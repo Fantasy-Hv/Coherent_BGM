@@ -29,7 +29,7 @@ public class EventHandler {
         if(event.getConfig().getModId().equals(CoherentBGM.MODID)){
             minDelay = Config.MUSIC_MIN_INTERVAL.get();
             maxDelay = Config.MUSIC_MAX_INTERVAL.get();
-            LOGGER.debug("MusicEventInterceptor: interval :{{}s,{}s} ",minDelay,maxDelay );
+            LOGGER.debug("coherentbgm:EventInterceptor: interval :{{}s,{}s} ",minDelay,maxDelay );
         }
     }
 }
