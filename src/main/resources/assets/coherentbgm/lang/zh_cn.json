@@ -1,0 +1,8 @@
+{
+
+  "coherentbgm.configuration.title": "CoherentBGM Configs",
+  "coherentbgm.configuration.section.coherentbgm.common.toml": "CoherentBGM Configs",
+  "coherentbgm.configuration.section.coherentbgm.common.toml.title": "CoherentBGM Configs",
+  "coherentbgm.configuration.musicMinInterval": "最小音乐间隔",
+  "coherentbgm.configuration.musicMaxInterval": "最大音乐间隔"
+}

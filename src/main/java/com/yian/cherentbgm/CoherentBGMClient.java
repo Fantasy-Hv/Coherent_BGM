@@ -25,7 +25,5 @@ public class CoherentBGMClient {
     @SubscribeEvent
     static void onClientSetup(FMLClientSetupEvent event) {
         // Some client setup code
-        CoherentBGM.LOGGER.info("HELLO FROM CLIENT SETUP");
-        CoherentBGM.LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());
     }
 }
