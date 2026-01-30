@@ -1,0 +1,13 @@
+{
+  "itemGroup.coherentbgm": "Example Mod Tab",
+  "block.coherentbgm.example_block": "Example Block",
+  "item.coherentbgm.example_item": "Example Item",
+
+  "coherentbgm.configuration.title": "CoherentBGM Configs",
+  "coherentbgm.configuration.section.coherentbgm.common.toml": "CoherentBGM Configs",
+  "coherentbgm.configuration.section.coherentbgm.common.toml.title": "CoherentBGM Configs",
+  "coherentbgm.configuration.items": "Item List",
+  "coherentbgm.configuration.logDirtBlock": "Log Dirt Block",
+  "coherentbgm.configuration.magicNumberIntroduction": "Magic Number Text",
+  "coherentbgm.configuration.magicNumber": "Magic Number"
+}
